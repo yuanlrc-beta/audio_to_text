@@ -1,0 +1,14 @@
+# 音频/视频转文字工具 - Python 依赖
+# Python >= 3.8
+
+# 语音识别（含 torch、numpy、tqdm 等）
+openai-whisper>=20231117
+
+# 图形界面
+PyQt6>=6.4.0
+
+# 视频音频提取（需 ffmpeg）
+moviepy>=1.0.3,<2.0
+
+# 进度条（whisper 已依赖，显式列出便于单独安装）
+tqdm>=4.64.0
